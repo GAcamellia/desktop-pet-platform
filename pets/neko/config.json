@@ -1,0 +1,8 @@
+{
+  "id": "neko",
+  "name": "Mochi",
+  "species": "cat",
+  "defaultEmotion": "happy",
+  "defaultState": "idle",
+  "renderer": "css-layered"
+}

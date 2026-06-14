@@ -1,0 +1,12 @@
+{
+  "defaultEmotion": "happy",
+  "supportedEmotions": ["happy", "calm", "sleepy", "angry"],
+  "stateEmotionMap": {
+    "idle": "happy",
+    "walk": "calm",
+    "sleep": "sleepy",
+    "happy": "happy",
+    "angry": "angry",
+    "dragged": "calm"
+  }
+}

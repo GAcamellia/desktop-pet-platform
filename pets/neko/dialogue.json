@@ -1,0 +1,6 @@
+{
+  "idle": ["Ready when you are.", "The desktop feels cozy today."],
+  "walk": ["Tiny patrol in progress.", "I found a better angle."],
+  "dragged": ["Whee.", "New spot acquired."],
+  "sleep": ["Zzz...", "Wake me for snacks."]
+}
